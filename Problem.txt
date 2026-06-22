@@ -1,0 +1,49 @@
+Task: Develop an application for monitoring a child's activity.
+
+Purpose of the program: Allow parents or guardians to keep a daily record of important events and activities of the child (sleep, feeding, walks, toilet), with the ability to view statistics for the selected day.
+
+Main functionality:
+
+Calendar
+
+The main screen contains a standard calendar with the ability to select a date.
+
+Selecting the event time
+
+After selecting a date, the user sees a time scale from 00:00 to 24:59.
+
+The time can be selected manually (hours/minutes) or from a ready-made list, similar to an alarm clock.
+
+Adding an activity
+
+The user selects one or more types of activities:
+
+Sleep (start / end)
+
+Walk (start / end)
+
+Feeding (breast / bottle)
+
+Toilet
+
+The selected activities are saved in the list for this time.
+
+Activity display
+
+The activity column displays the activities that the user has added, opposite the corresponding time.
+
+Daily statistics
+
+At the bottom of the screen, an automatically generated table with the following summaries is displayed:
+
+Number of meals per day
+
+Total time and number of sleep periods
+
+Total time and number of walks
+
+Number of toilet visits
+
+For sleep and walks, the start and end are taken into account to determine the duration.
+
+Usage scenario: The user opens the application → selects a date in the calendar → sets the time of the event → adds one or more activities → views the updated statistics of the day at the bottom of the screen.
